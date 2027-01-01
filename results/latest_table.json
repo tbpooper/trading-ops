@@ -34,7 +34,7 @@
         "target_hit": 44,
         "timeout": 3
       },
-      "updatedAt": "2027-01-01T04:22:31Z"
+      "updatedAt": "2027-01-01T12:56:55Z"
     },
     {
       "artifact": "artifacts/backtest-artifacts-v9-777",
@@ -70,7 +70,7 @@
         "target_hit": 45,
         "timeout": 2
       },
-      "updatedAt": "2027-01-01T04:22:31Z"
+      "updatedAt": "2027-01-01T12:56:54Z"
     },
     {
       "artifact": "artifacts/backtest-artifacts-v9-1337",
@@ -106,7 +106,7 @@
         "target_hit": 45,
         "timeout": 2
       },
-      "updatedAt": "2027-01-01T04:22:49Z"
+      "updatedAt": "2027-01-01T12:56:52Z"
     },
     {
       "artifact": "artifacts/backtest-artifacts-v9-404",
@@ -142,7 +142,7 @@
         "target_hit": 45,
         "timeout": 2
       },
-      "updatedAt": "2027-01-01T04:22:30Z"
+      "updatedAt": "2027-01-01T12:56:52Z"
     }
   ]
 }
